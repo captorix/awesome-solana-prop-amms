@@ -49,7 +49,7 @@ List of **Proprietary AMMs** (propAMM/darkAMM) on Solana and related open-source
 
 
 - [@moonshiesty on prop AMMs (X)](https://x.com/moonshiesty/status/2019803058750824710) — Reverse Engineering propAMMs Pricing Curves.
-- [HostDeFi](https://hostdefi.com) - Token-safety scanner and multi-chain DEX front-end: free A+–F risk grades on Solana and 8 EVM chains plus a keyless REST API.
+- [HostDeFi](https://hostdefi.com) - Token-safety scanner and multi-chain DEX front-end: free A+–F risk grades on Solana and 7 EVM chains plus a keyless REST API.
 
 
 ---
